@@ -1,6 +1,6 @@
 [project]
 name = "phys-601-hello-world"
-version = "0.1.1"
+version = "0.1.2"
 description = "Hello world module for Phys 601 to test that package manager is working correctly."
 readme = "README.md"
 authors = [
@@ -8,8 +8,6 @@ authors = [
 ]
 requires-python = "~=3.10.0"
 dependencies = [
-  "spyder",
-  "spyder-kernels",
 ]
 
 [dependency-groups]
